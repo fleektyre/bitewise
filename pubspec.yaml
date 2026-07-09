@@ -1,0 +1,34 @@
+name: bitewise_ai
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  cached_network_image: ^3.4.1
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.5.2
+  flutter_riverpod: ^2.5.1
+  gap: ^3.0.1
+  google_fonts: ^8.0.2
+  http: ^1.6.0
+  lucide_icons_flutter: ^1.0.0
+  flutter_svg: ^2.0.10+1
+  fl_chart: ^0.70.2
+  geolocator: ^13.0.1
+  geocoding: ^3.0.0
+  purchases_flutter: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
